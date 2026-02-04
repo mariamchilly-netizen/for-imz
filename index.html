@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You</title>
+    <style>
+        body { 
+            font-family: 'Arial', sans-serif; 
+            /* Replace the URL below with a link to your photo */
+            background-image: url('YOUR_IMAGE_URL_HERE');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .container { 
+            text-align: center; 
+            background: rgba(255, 255, 255, 0.7); /* Adds a slight blur/fade so the button is easy to see */
+            padding: 40px;
+            border-radius: 20px;
+        }
+        button { 
+            padding: 15px 30px; 
+            font-size: 18px; 
+            cursor: pointer; 
+            background-color: #ff4081; 
+            color: white; 
+            border: none; 
+            border-radius: 25px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <button onclick="showMessage()">Click for a surprise ❤️</button>
+</div>
+
+<script>
+    function showMessage() {
+        alert("I am sorry. Lets be friends again. ❤️❤️❤️");
+    }
+    
+    window.onload = function() {
+        setTimeout(() => {
+            alert("I am sorry. Lets be friends again. ❤️❤️❤️");
+        }, 500);
+    };
+</script>
+
+</body>
+</html>
+
